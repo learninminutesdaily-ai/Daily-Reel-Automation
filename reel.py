@@ -70,7 +70,8 @@ def build(topic):
     video = OUT / "reel.mp4"
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0",
                     "-i", str(OUT / "list.txt"), "-i", str(OUT / "mix.wav"),
-                    "-c:v", "copy", "-af", "loudnorm=I=-15:TP=-1.5", "-ar", "48000",
+                    "-c:v", "libx264", "-pix_fmt", "yuv420p", "-g", "60", "-bf", "0", "-flags", "+cgop",
+"-maxrate", "8M", "-bufsize", "16M", "-ac", "2", "-use_editlist", "0", "-af", "loudnorm=I=-15:TP=-1.5", "-ar", "48000",
                     "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart",
                     "-shortest", str(video)], check=True)
     return video, meta["caption"]
