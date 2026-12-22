@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 24: Configuration, Picklists and Group Services. #veevavault #configuration #picklists #java #learninminutes",
+  "lines": [
+    "Welcome to Part 24. Let's explore configuration, picklists and group services.",
+    "Vault configuration and metadata influence how your extension behaves.",
+    "Use SDK configuration capabilities to work with supported Vault settings.",
+    "Read configured values instead of relying on assumptions about every environment.",
+    "Picklists provide configured choices for fields that use controlled values.",
+    "PicklistService supports documented operations for picklist-related information.",
+    "GroupService provides supported ways to retrieve group information.",
+    "Group details can help your extension understand the relevant access context.",
+    "Check configuration, metadata and permissions before using these values in business logic.",
+    "That's configuration, picklists and groups. Next, let's explore Execute-As and user context."
+  ]
+}

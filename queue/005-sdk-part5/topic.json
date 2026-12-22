@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 5: Service Architecture. Understand how SDK services organize platform operations. #veevavault #sdkarchitecture #java #vaultdeveloper #learninminutes",
+  "lines": [
+    "In this part, we'll understand the service-based architecture of the Vault Java SDK.",
+    "An SDK service provides an organized way to access a particular platform capability.",
+    "Services help developers avoid building every operation from scratch.",
+    "QueryService is used for retrieving Vault information through supported query operations.",
+    "RecordService supports operations related to object records.",
+    "DocumentService provides capabilities for working with Vault documents.",
+    "Service requests are built using the SDK's supported request patterns.",
+    "The service response contains the outcome and information needed for further processing.",
+    "Choose the service that matches your task, and handle results and errors appropriately.",
+    "That's the SDK service architecture. Next, we'll explore QueryService and retrieving Vault data."
+  ]
+}

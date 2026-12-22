@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 10: Record Attachments. Understand files connected to object records. #veevavault #attachments #recordservice #java #learninminutes",
+  "lines": [
+    "Welcome to Part 10. Let's understand files linked to Vault object records.",
+    "A record attachment connects a file with a particular business record.",
+    "Attachments can support processes that need documents or supporting evidence.",
+    "Your extension must identify the correct record and attachment context.",
+    "Use the SDK's supported attachment operations and request patterns.",
+    "File information and content handling depend on the operation and platform configuration.",
+    "Check that the required file and record references are available before processing.",
+    "Handle missing files, permission issues and failed operations carefully.",
+    "Keep file handling secure and avoid exposing sensitive attachment content in logs.",
+    "That's record attachment processing. Next, let's explore DocumentService fundamentals."
+  ]
+}

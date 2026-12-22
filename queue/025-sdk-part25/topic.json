@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 25: Execute-As. Understand identity and execution context. #veevavault #executeas #security #java #learninminutes",
+  "lines": [
+    "Welcome to Part 25. Let's explore Execute-As and execution identity.",
+    "Execution context determines the identity and conditions under which SDK code runs.",
+    "The ExecuteAs SDK package supports documented ways to execute code in another user context.",
+    "Changing execution context can affect the data and operations available to the code.",
+    "Understand which user identity is being used before performing an operation.",
+    "The target user's permissions and the supported execution rules matter.",
+    "Use the least privilege needed for the intended business task.",
+    "Never assume a context change automatically grants unrestricted access.",
+    "Validate security behavior carefully and test against your configured Vault environment.",
+    "That's Execute-As. Next, we'll explore Web APIs and custom APIs that extend Vault."
+  ]
+}

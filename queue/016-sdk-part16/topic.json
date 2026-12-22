@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 16: Role Services. Understand access roles for records and documents. #veevavault #roleservices #security #java #learninminutes",
+  "lines": [
+    "In Part 16, let's explore role services and Vault access roles.",
+    "Vault roles help define who can access or work with particular records and documents.",
+    "Access rules depend on the configured security model and object context.",
+    "SDK role services provide supported ways to work with role-related information.",
+    "Understand the difference between retrieving role details and changing role assignments.",
+    "Role operations must respect the permissions of the executing user or context.",
+    "Check the target record or document before applying access-related changes.",
+    "Avoid assuming that every role or assignment is available in every Vault.",
+    "Test role behavior with users and records that reflect your security configuration.",
+    "That's role services. Next, let's explore workflow instances, tasks and actions."
+  ]
+}

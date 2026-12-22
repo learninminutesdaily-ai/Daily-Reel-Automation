@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 3: Triggers, Actions and APIs. Understand how extension code runs. #veevavault #javatriggers #vaultsdk #customapi #learninminutes",
+  "lines": [
+    "Let's understand how custom Java code enters the Vault execution lifecycle.",
+    "An SDK entry point connects your implementation to a supported Vault event or operation.",
+    "Record triggers execute custom logic in response to supported record processing events.",
+    "Before triggers can validate or prepare data before the record operation completes.",
+    "After triggers can perform follow-up processing once the record operation reaches its supported stage.",
+    "Custom actions let developers implement business operations beyond standard platform behavior.",
+    "Custom APIs expose supported custom logic through an API entry point.",
+    "The execution context influences which data and operations your extension can access.",
+    "Deploy and monitor your code carefully, then use debugging tools to investigate issues.",
+    "Triggers, actions and custom APIs are key extension patterns. Next, explore core SDK utilities."
+  ]
+}

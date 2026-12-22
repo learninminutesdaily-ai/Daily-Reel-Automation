@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 22: JSON Services and Models. #veevavault #json #java #vaultsdk #learninminutes",
+  "lines": [
+    "Welcome to Part 22. Let's explore JSON services and structured models.",
+    "JSON is a common format for representing structured information.",
+    "A JSON object stores named values, while an array stores an ordered collection of items.",
+    "JsonService provides SDK capabilities for supported JSON processing operations.",
+    "Use documented SDK parsing methods to read JSON content safely.",
+    "JSON builders and supported utilities can help construct structured output.",
+    "User-defined models help represent data using meaningful Java structures.",
+    "Mapping data into models requires attention to field names and expected types.",
+    "Validate required values and serialization behavior before using the output.",
+    "That's JSON and models. Next, let's explore notification, email and localization services."
+  ]
+}

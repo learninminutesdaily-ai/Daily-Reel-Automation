@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 28: Annotation and AI Services. #veevavault #annotation #ai #java #learninminutes",
+  "lines": [
+    "Welcome to Part 28. Let's explore specialized annotation and AI-related capabilities.",
+    "Annotations can provide contextual information associated with supported document content.",
+    "SDK annotation capabilities depend on the documented operations and supported data structures.",
+    "Understand the document and annotation context before processing related information.",
+    "AI-related capabilities may support specialized platform use cases where available.",
+    "Confirm that the intended feature is supported in your SDK version and Vault configuration.",
+    "Use the documented request and response patterns for these specialized services.",
+    "Validate returned information and consider its intended business use.",
+    "Avoid assuming that every Vault environment exposes identical AI or annotation functionality.",
+    "That's specialized SDK capabilities. Next, let's explore validation, packaging and deployment."
+  ]
+}

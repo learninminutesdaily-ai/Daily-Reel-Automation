@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 11: DocumentService Fundamentals. #veevavault #documentservice #java #vaultsdk #learninminutes",
+  "lines": [
+    "Welcome to Part 11. Let's explore DocumentService in the Vault Java SDK.",
+    "Vault documents store controlled content together with document metadata.",
+    "DocumentService provides SDK capabilities for supported document operations.",
+    "Document metadata describes properties such as document type and configured fields.",
+    "Use the supported SDK request patterns to retrieve document information.",
+    "Document operations may depend on lifecycle state and Vault configuration.",
+    "Check required fields and document references before performing an operation.",
+    "Handle responses and failures carefully to keep your extension reliable.",
+    "Always consider permissions and document lifecycle rules during processing.",
+    "That's DocumentService fundamentals. Next, we'll explore document creation and version management."
+  ]
+}

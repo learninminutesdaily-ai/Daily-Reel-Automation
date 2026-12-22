@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 8: Record Triggers. Learn event-driven record validation and processing. #veevavault #recordtriggers #java #vaultsdk #learninminutes",
+  "lines": [
+    "Welcome to Part 8. Let's explore record triggers and their processing lifecycle.",
+    "A record trigger runs custom SDK logic in response to a supported record event.",
+    "Triggers connect business events to custom validation or processing rules.",
+    "Before-trigger logic can inspect or validate data before the operation proceeds.",
+    "Use validation to check required values and business conditions.",
+    "After-trigger logic can perform supported follow-up processing after the record event.",
+    "Trigger code should be focused, predictable and designed for its execution context.",
+    "Avoid unnecessary processing and understand how failures affect the record operation.",
+    "Test trigger behavior with realistic records and relevant Vault configuration.",
+    "Record triggers bring business rules into the lifecycle. Next, we'll explore object metadata."
+  ]
+}

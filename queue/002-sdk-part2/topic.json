@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 2: Development Environment. Build your Java workspace step by step. #veevavault #javadevelopment #maven #intellijidea #learninminutes",
+  "lines": [
+    "In this part, let's prepare the environment needed to develop Vault Java SDK extensions.",
+    "Start with a compatible Java Development Kit to compile and run your Java code.",
+    "IntelliJ IDEA provides a workspace to write, navigate and debug your project.",
+    "Maven helps manage dependencies and organizes the project build process.",
+    "Your pom.xml file contains project settings and dependency configuration.",
+    "Import the Maven project so your IDE can resolve its libraries and build structure.",
+    "A Vault sandbox provides an environment to test your extension deployment.",
+    "Verify the Java version, Maven configuration and project build before continuing.",
+    "Local development prepares the extension, while Vault provides the target execution environment.",
+    "Your development environment is ready. Next, let's explore how SDK code executes."
+  ]
+}

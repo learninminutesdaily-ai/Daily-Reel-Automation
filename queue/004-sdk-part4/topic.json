@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 4: Core Utilities. Learn the reusable tools that simplify SDK development. #veevavault #javautilities #vaultsdk #developer #learninminutes",
+  "lines": [
+    "Welcome to core utilities, the reusable building blocks of Vault Java SDK development.",
+    "The SDK includes utility packages that help simplify common development tasks.",
+    "VaultCollections provides convenient collection-related functionality for SDK code.",
+    "Maps and lists help organize values, process results and pass structured information.",
+    "Use the appropriate collection structure to keep your code readable and manageable.",
+    "Developer logs help you understand execution flow and investigate unexpected behavior.",
+    "Logging useful context makes troubleshooting easier without exposing sensitive information.",
+    "User-defined models can help represent structured data used by your extension.",
+    "When working with models and JSON, verify the expected structure and supported serialization behavior.",
+    "Core utilities make SDK code more reusable and readable. Next, let's understand service architecture."
+  ]
+}

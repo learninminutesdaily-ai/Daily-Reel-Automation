@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 30: Troubleshooting and Best Practices. Complete your SDK learning journey. #veevavault #troubleshooting #java #vaultsdk #learninminutes",
+  "lines": [
+    "Welcome to Part 30, the final capstone of our Vault Java SDK learning series.",
+    "Start troubleshooting by understanding what your extension was expected to do.",
+    "Use Vault Debug Logs to investigate failures and review relevant execution details.",
+    "Understand runtime restrictions and design your code to work within platform limits.",
+    "Validate inputs, metadata and business rules before processing important data.",
+    "Keep service operations focused and handle responses and errors consistently.",
+    "Use safe execution patterns and respect permissions and security context.",
+    "Build maintainable extensions with clear logic, reusable utilities and meaningful logging.",
+    "Test, package, deploy and monitor your extension using the supported SDK workflow.",
+    "Congratulations! You've completed the Vault Java SDK learning series. Keep building, testing and learning."
+  ]
+}

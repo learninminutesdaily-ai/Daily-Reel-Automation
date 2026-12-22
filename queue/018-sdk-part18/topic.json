@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 18: Job Service. Understand asynchronous processing in Vault. #veevavault #jobservice #async #java #learninminutes",
+  "lines": [
+    "In Part 18, let's explore JobService and asynchronous processing.",
+    "Some tasks are better handled through a job rather than immediate processing.",
+    "A job allows supported work to execute through Vault's job framework.",
+    "JobService provides SDK capabilities for supported job operations.",
+    "A request can initiate processing that completes separately from the original call.",
+    "Your code should distinguish job submission from final job completion.",
+    "Use the documented mechanisms to inspect job status or results when available.",
+    "Handle failed, delayed or incomplete jobs as part of your integration design.",
+    "Avoid assuming that submitting a job means its work has already finished.",
+    "That's asynchronous processing. Next, let's explore HTTP callouts and external connections."
+  ]
+}

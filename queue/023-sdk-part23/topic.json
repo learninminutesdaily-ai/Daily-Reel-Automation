@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 23: Notification, Email and Localization Services. #veevavault #notifications #localization #java #learninminutes",
+  "lines": [
+    "Welcome to Part 23. Let's explore communication and localization utilities.",
+    "Notification, email and localization are different needs within a business application.",
+    "NotificationService supports documented notification-related capabilities.",
+    "EmailService provides supported email-related functionality within the SDK.",
+    "TranslationService and LocalizationService support different localization use cases.",
+    "Translated messages help present information in the appropriate language.",
+    "Locale-aware formatting can help display dates, numbers and other values correctly.",
+    "Choose the utility that matches your intended communication or localization task.",
+    "Verify supported behavior, configuration and available language resources.",
+    "That's communication and localization. Next, let's explore configuration, picklists and groups."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 9: Object Metadata. Learn fields, types and metadata-driven logic. #veevavault #metadata #java #vaultsdk #learninminutes",
+  "lines": [
+    "In Part 9, we'll explore object metadata and how it shapes SDK processing.",
+    "Metadata describes the structure of Vault objects and their configured fields.",
+    "Fields can represent different data types, each with its own expected value format.",
+    "Understanding field types helps you validate and process values correctly.",
+    "Metadata-driven code can adapt to configured object structures instead of assuming everything.",
+    "Field names and configuration should be verified in the target Vault environment.",
+    "Dynamic data processing requires careful handling of missing or unexpected values.",
+    "Use the metadata information relevant to your task and avoid hard-coded assumptions.",
+    "Check validation rules, required fields and business configuration before updating records.",
+    "Metadata makes Vault data structure understandable. Next, let's explore record attachments."
+  ]
+}

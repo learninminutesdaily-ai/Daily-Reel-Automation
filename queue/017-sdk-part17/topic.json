@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 17: Workflow Services. Understand workflow instances and task processing. #veevavault #workflows #java #vaultsdk #learninminutes",
+  "lines": [
+    "Welcome to Part 17. Let's explore workflow services in the Vault Java SDK.",
+    "A workflow coordinates business steps that involve people, tasks and decisions.",
+    "A workflow instance represents a particular execution of a configured workflow.",
+    "Tasks are assigned steps that users may need to complete during the workflow.",
+    "SDK workflow capabilities support documented operations on workflow information and tasks.",
+    "Task actions depend on the workflow design and available user permissions.",
+    "Your extension should identify the correct workflow instance and task context.",
+    "Check the workflow state before attempting supported actions.",
+    "Handle task responses and failures without assuming every action will succeed.",
+    "That's workflow processing. Next, we'll explore asynchronous jobs and JobService."
+  ]
+}

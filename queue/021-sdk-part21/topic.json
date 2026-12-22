@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 21: CSV Services. Learn to read, build and write structured data. #veevavault #csv #java #vaultsdk #learninminutes",
+  "lines": [
+    "Welcome to Part 21. Let's explore CSV services for structured data.",
+    "CSV is a practical format for storing tabular information using rows and columns.",
+    "Each row represents a data entry, while columns represent individual values.",
+    "CsvService provides SDK capabilities for supported CSV reading and writing tasks.",
+    "CsvReadParameters help define how the input CSV should be interpreted.",
+    "CsvData represents structured information that your code can process.",
+    "Builder utilities help construct CSV output in an organized way.",
+    "Check headers, delimiters and value formats when reading or generating CSV files.",
+    "Validate the resulting data before using it in further Vault processing.",
+    "That's CSV services. Next, let's explore JSON services and user-defined models."
+  ]
+}

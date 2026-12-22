@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 14: Binders and Document Structure. #veevavault #binders #documentstructure #java #learninminutes",
+  "lines": [
+    "In Part 14, let's understand binders and how Vault organizes document content.",
+    "A binder helps organize related documents into a structured collection.",
+    "Documents can appear within a binder's hierarchy according to its configured structure.",
+    "Binder relationships help users navigate related content more easily.",
+    "SDK code should distinguish document records from binder structure and references.",
+    "Use supported operations to retrieve or work with binder information.",
+    "Understand the structure before attempting to process nested content.",
+    "Check the target document and binder context to avoid incorrect references.",
+    "Validate your approach against the actual Vault configuration and permissions.",
+    "That's binder structure. Next, we'll explore lifecycle services and state transitions."
+  ]
+}

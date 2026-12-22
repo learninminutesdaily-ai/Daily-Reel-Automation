@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 20: Integration Services and Messaging. #veevavault #integration #messaging #java #learninminutes",
+  "lines": [
+    "In Part 20, let's explore integration services and messaging concepts.",
+    "Integrations connect Vault processes with other systems that support your business.",
+    "Messaging helps communicate information or work between components.",
+    "SDK integration capabilities provide supported patterns for particular extension use cases.",
+    "Understand which system owns the data and which component initiates the operation.",
+    "Design messages with clear content and the context needed by the receiving system.",
+    "Handle delivery results, failures and retry behavior according to the supported design.",
+    "Avoid assuming that external systems always respond immediately or successfully.",
+    "Keep integration logic secure, observable and maintainable.",
+    "That's integration and messaging. Next, let's explore CSV services for structured data."
+  ]
+}

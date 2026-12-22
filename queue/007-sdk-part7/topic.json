@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 7: RecordService. Understand object record operations in Vault. #veevavault #recordservice #java #vaultsdk #learninminutes",
+  "lines": [
+    "In Part 7, let's explore RecordService and object record operations.",
+    "Vault object records store structured business information such as fields and values.",
+    "RecordService provides SDK capabilities for supported record operations.",
+    "Create operations add new records when required data and configuration allow.",
+    "Update operations change fields on existing records according to platform rules.",
+    "Retrieve the record information your extension needs before processing it.",
+    "Bulk operations can help process multiple records using supported request patterns.",
+    "Validate field values and required data before attempting record changes.",
+    "Always consider permissions, record lifecycle rules and error handling.",
+    "That's RecordService in action. Next, let's understand record triggers and processing."
+  ]
+}

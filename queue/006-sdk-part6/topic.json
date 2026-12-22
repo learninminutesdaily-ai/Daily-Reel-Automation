@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 6: QueryService. Learn how SDK code retrieves Vault data. #veevavault #queryservice #vql #java #learninminutes",
+  "lines": [
+    "Welcome to Part 6. Today we're exploring QueryService and data retrieval.",
+    "QueryService provides an SDK pathway for querying information stored in Vault.",
+    "A query describes which data you want to retrieve and the conditions it should match.",
+    "Vault Query Language, or VQL, is used to express supported Vault data queries.",
+    "Select the fields you need instead of requesting unnecessary information.",
+    "Filters help narrow the result set to the records relevant to your business task.",
+    "Query results must be handled using the response structures supported by the SDK.",
+    "Large or complex queries should be designed carefully for efficiency and platform constraints.",
+    "Validate query behavior against your Vault configuration and available metadata.",
+    "QueryService helps retrieve Vault information. Next, let's explore RecordService operations."
+  ]
+}

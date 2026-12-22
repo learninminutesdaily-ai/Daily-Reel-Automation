@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 12: Document Creation and Version Management. #veevavault #documentversions #java #vaultsdk #learninminutes",
+  "lines": [
+    "In Part 12, let's understand document creation and version management.",
+    "Creating a document begins with the required document data and metadata.",
+    "The SDK provides supported operations for submitting document creation requests.",
+    "Required fields and configuration determine which document details must be supplied.",
+    "A document can have multiple versions as its content changes over time.",
+    "Version management helps preserve controlled document history.",
+    "Use supported operations to work with document versions and their associated information.",
+    "Check document lifecycle and permissions before making changes.",
+    "Verify the resulting document and version details after an operation completes.",
+    "That's document creation and versioning. Next, we'll explore document files and renditions."
+  ]
+}

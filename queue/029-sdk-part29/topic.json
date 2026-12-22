@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 29: Validation, Packaging and Deployment. #veevavault #deployment #javadevelopment #vaultsdk #learninminutes",
+  "lines": [
+    "Welcome to Part 29. Let's prepare your Vault SDK extension for deployment.",
+    "Validation begins by checking the code against your intended business requirements.",
+    "Review supported SDK APIs and confirm compatibility with your target version.",
+    "Build your project using the configured Java and Maven environment.",
+    "Resolve compilation issues and verify that the required dependencies are included.",
+    "Package the extension using the supported Vault SDK deployment workflow.",
+    "Deploy into the intended Vault environment and verify the configured entry points.",
+    "Test realistic scenarios, including invalid data, failures and access restrictions.",
+    "Monitor the deployed extension and confirm that its behavior matches expectations.",
+    "That's validation and deployment. Next, we'll bring everything together in the final capstone."
+  ]
+}

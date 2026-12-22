@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 19: HTTP Callouts. Understand Vault and external service connections. #veevavault #http #integrations #java #learninminutes",
+  "lines": [
+    "Welcome to Part 19. Let's explore HTTP callouts and external connections.",
+    "An HTTP callout allows supported SDK code to communicate with an external service.",
+    "A callout begins by preparing the request for the intended endpoint.",
+    "The request may include headers, parameters and content according to the integration design.",
+    "Vault's supported HTTP functionality and configuration determine how requests are made.",
+    "The external service returns a response that your code must interpret.",
+    "Check response status and content rather than assuming every request succeeds.",
+    "Timeouts, connectivity problems and remote errors need appropriate handling.",
+    "Protect credentials and sensitive information, and follow approved integration security practices.",
+    "That's HTTP callouts. Next, we'll explore integration services and messaging."
+  ]
+}

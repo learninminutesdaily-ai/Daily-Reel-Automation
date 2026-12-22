@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 15: Lifecycle Services. #veevavault #lifecycles #java #vaultsdk #learninminutes",
+  "lines": [
+    "Welcome to Part 15. Let's explore document and record lifecycle concepts.",
+    "A lifecycle defines the states a configured Vault object can move through.",
+    "Lifecycle state represents where a record or document sits in its business process.",
+    "State changes are governed by configured rules and supported actions.",
+    "Lifecycle metadata helps developers understand the available state information.",
+    "Use the appropriate SDK service operations to work with lifecycle-related capabilities.",
+    "Not every state transition is available to every user or object.",
+    "Check permissions, entry criteria and configured lifecycle rules before taking action.",
+    "Handle rejected or unavailable transitions as part of robust error processing.",
+    "That's lifecycle processing. Next, we'll explore access roles and role services."
+  ]
+}

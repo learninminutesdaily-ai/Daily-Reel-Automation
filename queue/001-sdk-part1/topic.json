@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 1: SDK Fundamentals. Start your journey into Vault extensions. Follow LEARN IN MINUTES DAILY for the complete series. #veevavault #java #sdk #lifesciencetech #learninminutes",
+  "lines": [
+    "Welcome to the Veeva Vault Java SDK learning series. Let's begin with the fundamentals.",
+    "The Vault Java SDK helps developers build custom extensions that run within the Vault platform.",
+    "It allows Java code to interact with Vault data and supported platform capabilities.",
+    "The development process starts with writing Java code using the SDK libraries.",
+    "Vault extensions can respond to business events and perform custom processing.",
+    "Record triggers help execute logic when supported record events occur.",
+    "SDK services provide tools for querying and working with Vault information.",
+    "Developers build, test, package and deploy their extensions into Vault.",
+    "Always understand the execution context and platform rules before writing custom logic.",
+    "That's the foundation of the Vault Java SDK. Next, let's prepare your development environment."
+  ]
+}

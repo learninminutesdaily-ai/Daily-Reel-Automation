@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 27: Web APIs and Custom APIs. #veevavault #customapi #webapi #java #learninminutes",
+  "lines": [
+    "Welcome to Part 27. Let's explore custom APIs and extending Vault.",
+    "Custom APIs allow developers to expose supported custom business logic through API entry points.",
+    "An external caller sends a request to the configured custom API endpoint.",
+    "The SDK entry point connects the request to your extension implementation.",
+    "Your code processes the request using supported Vault services and business rules.",
+    "A custom API can help implement a focused operation not covered by a standard workflow.",
+    "Design clear request handling and validate the input before processing.",
+    "Return appropriate results and handle failures according to the supported API behavior.",
+    "Secure your endpoint and verify access requirements before deployment.",
+    "That's custom API development. Next, let's explore specialized annotation and AI capabilities."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 13: Document Files and Renditions. #veevavault #documentfiles #renditions #java #learninminutes",
+  "lines": [
+    "Welcome to Part 13. Let's explore document files, renditions and attachments.",
+    "A Vault document includes metadata and can be associated with content files.",
+    "The document file contains the actual content managed by Vault.",
+    "Renditions are alternate representations of document content for supported uses.",
+    "Attachments and related files may serve different purposes in a document workflow.",
+    "Use the SDK's documented operations to retrieve or process file information.",
+    "Check the document version so you're working with the intended content.",
+    "File operations can involve content streams and references that need careful handling.",
+    "Respect access permissions and protect document content during processing.",
+    "That's document file handling. Next, we'll explore binders and document structure."
+  ]
+}

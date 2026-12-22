@@ -1,0 +1,15 @@
+{
+  "caption": "Veeva Vault Java SDK Part 26: Execute-As and Security Context. #veevavault #securitycontext #executeas #java #learninminutes",
+  "lines": [
+    "In Part 26, let's focus on security context and safe execution.",
+    "Every SDK operation runs within an execution context that affects its behavior.",
+    "The context can influence what records, documents and actions are accessible.",
+    "Execute-As capabilities must be used according to supported SDK rules.",
+    "Identify the intended user and business purpose before using another execution context.",
+    "Access checks should be treated as an essential part of extension design.",
+    "Avoid using elevated permissions when a narrower access context is sufficient.",
+    "Validate results and handle authorization failures without exposing sensitive information.",
+    "Security testing should cover the users and roles relevant to your Vault configuration.",
+    "That's security context. Next, let's explore custom APIs and extending Vault functionality."
+  ]
+}
