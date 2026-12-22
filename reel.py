@@ -91,9 +91,16 @@ def publish(video, caption):
     auth = {"Authorization": f"OAuth {token}"}
     box = call("post", f"{api}/{user}/media", headers=auth,
                data={"media_type": "REELS", "upload_type": "resumable", "caption": caption})["id"]
-    call("post", f"https://rupload.facebook.com/ig-api-upload/{ver}/{box}",
-         headers={**auth, "offset": "0", "file_size": str(video.stat().st_size)},
-         data=video.read_bytes())
+    r = requests.post(f"https://rupload.facebook.com/ig-api-upload/{ver}/{box}",
+                      headers={**auth, "offset": "0", "file_size": str(video.stat().st_size),
+                               "Content-Type": "application/octet-stream"},
+                      data=video.read_bytes(), timeout=300)
+    print("Upload reply:", r.status_code, r.text)
+    if not r.ok:
+        time.sleep(30)
+        print("Container:", requests.get(f"{api}/{box}", headers=auth,
+              params={"fields": "status_code,status"}, timeout=60).text)
+        sys.exit("Upload failed")
     for _ in range(40):
         status = call("get", f"{api}/{box}", headers=auth,
                       params={"fields": "status_code"})["status_code"]
