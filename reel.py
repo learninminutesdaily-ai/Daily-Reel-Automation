@@ -84,33 +84,36 @@ def call(method, url, **kw):
     return r.json()
 
 
+def host(video):
+    import hashlib
+    stamp = str(int(time.time()))
+    sign = hashlib.sha1(f"timestamp={stamp}{os.environ['CLOUDINARY_SECRET']}".encode()).hexdigest()
+    with video.open("rb") as f:
+        r = requests.post(
+            f"https://api.cloudinary.com/v1_1/{os.environ['CLOUDINARY_CLOUD']}/video/upload",
+            data={"api_key": os.environ["CLOUDINARY_KEY"], "timestamp": stamp, "signature": sign},
+            files={"file": f}, timeout=300)
+    if not r.ok:
+        sys.exit(f"Cloudinary error {r.status_code}: {r.text}")
+    return r.json()["secure_url"]
+
+
 def publish(video, caption):
     token, user = os.environ["IG_TOKEN"], os.environ["IG_USER_ID"]
-    ver = os.getenv("GRAPH_VERSION") or "v24.0"
-    api = f"https://graph.facebook.com/{ver}"
+    api = f"https://graph.facebook.com/{os.getenv('GRAPH_VERSION') or 'v24.0'}"
     auth = {"Authorization": f"OAuth {token}"}
     box = call("post", f"{api}/{user}/media", headers=auth,
-               data={"media_type": "REELS", "upload_type": "resumable", "caption": caption})["id"]
-    r = requests.post(f"https://rupload.facebook.com/ig-api-upload/{ver}/{box}",
-                      headers={**auth, "offset": "0", "file_size": str(video.stat().st_size),
-                               "Content-Type": "application/octet-stream"},
-                      data=video.read_bytes(), timeout=300)
-    print("Upload reply:", r.status_code, r.text)
-    if not r.ok:
-        time.sleep(30)
-        print("Container:", requests.get(f"{api}/{box}", headers=auth,
-              params={"fields": "status_code,status"}, timeout=60).text)
-        sys.exit("Upload failed")
+               data={"media_type": "REELS", "video_url": host(video), "caption": caption})["id"]
     for _ in range(40):
-        status = call("get", f"{api}/{box}", headers=auth,
-                      params={"fields": "status_code"})["status_code"]
-        if status == "FINISHED":
+        state = call("get", f"{api}/{box}", headers=auth, params={"fields": "status_code,status"})
+        print(state)
+        if state["status_code"] == "FINISHED":
             break
-        if status in ("ERROR", "EXPIRED"):
-            sys.exit(f"Instagram could not process the video: {status}")
+        if state["status_code"] in ("ERROR", "EXPIRED"):
+            sys.exit("Instagram could not process the video")
         time.sleep(15)
     else:
-        sys.exit("Timed out waiting for Instagram to process the video")
+        sys.exit("Timed out waiting for Instagram")
     print("Published:", call("post", f"{api}/{user}/media_publish", headers=auth,
                              data={"creation_id": box})["id"])
 
