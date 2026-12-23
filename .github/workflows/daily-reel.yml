@@ -43,6 +43,9 @@ jobs:
           TOPIC: ${{ inputs.topic }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          CLOUDINARY_CLOUD: ${{ secrets.CLOUDINARY_CLOUD }}
+          CLOUDINARY_KEY: ${{ secrets.CLOUDINARY_KEY }}
+          CLOUDINARY_SECRET: ${{ secrets.CLOUDINARY_SECRET }}
           GRAPH_VERSION: ${{ vars.GRAPH_VERSION }}
       - uses: actions/upload-artifact@v4
         if: always()
